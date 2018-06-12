@@ -1,6 +1,6 @@
 - `git clone https://github.com/UyumazHakan/Hardware-Abstraction-Platform.git`
 - `cd Hardware-Abstraction-Platform/`
-- You need to install forever package, if you want to run modules in the background`npm install forever -g`
+- You need to install forever package, if you want to run modules in the background `npm install forever -g`
 
 #### How to Setup MongoDB
 - See [MongoDB installation instructions](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
